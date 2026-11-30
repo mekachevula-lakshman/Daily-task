@@ -156,4 +156,4 @@ print(f"Type: {type(single_score)}")
 original_scores = (70, 85, 90)
 corrected_scores = (75,) + original_scores[1:]
 print(f"Original scores: {original_scores}")
-print(f"Corrected scores: {corrected_scores}")*
+print(f"Corrected scores: {corrected_scores}")
